@@ -1,0 +1,42 @@
+{
+  "threshold": 0.66,
+  "call_threshold": 0.8,
+  "oof_flags": 1121,
+  "call_budget": 280,
+  "oof_calls": 256,
+  "eta": {
+    "name": "Lasso",
+    "version": "d60339e4bc87",
+    "sha256": "d60339e4bc878aa4337a645416da87901912fd9701e962a7ab9ca80d40211514",
+    "inputs": [
+      "restaurant_id",
+      "order_ts",
+      "city",
+      "items",
+      "order_value_inr",
+      "distance_km",
+      "weather",
+      "payment_mode",
+      "promo_used"
+    ],
+    "width": 30
+  },
+  "cancel": {
+    "name": "XGBClassifier",
+    "version": "71e5fa4fcb2e",
+    "sha256": "71e5fa4fcb2e4bb37f8435900bc827c7e1973531787ce775d4f3dd463c40d45b",
+    "inputs": [
+      "restaurant_id",
+      "order_ts",
+      "city",
+      "items",
+      "order_value_inr",
+      "distance_km",
+      "weather",
+      "payment_mode",
+      "promo_used"
+    ],
+    "width": 35
+  },
+  "eta_within_10": 0.9132706374085684
+}

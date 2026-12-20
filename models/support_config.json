@@ -1,0 +1,8 @@
+{
+  "embedding": "minilm",
+  "llm": "qwen",
+  "reranker": "cross",
+  "judge": "qwen",
+  "retriever": "cross",
+  "threshold": 0.25
+}

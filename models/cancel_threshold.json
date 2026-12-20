@@ -1,0 +1,15 @@
+{
+  "model": "XGBoost",
+  "threshold": 0.66,
+  "positive_class": 1,
+  "comparison": ">=",
+  "selection": "highest mean five-fold average precision",
+  "threshold_source": "training out-of-fold scores",
+  "objective": "minimum INR per 1000 orders, lowest threshold on ties",
+  "false_negative_inr": 120,
+  "false_positive_inr": 15,
+  "seed": 42,
+  "model_sha256": "71e5fa4fcb2e4bb37f8435900bc827c7e1973531787ce775d4f3dd463c40d45b",
+  "train_sha256": "243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6",
+  "catalogue_sha256": "f72e23b27c5521a982e62f865a46e6a28c41c2af04d6e39a4904aa2c5b8c2631"
+}

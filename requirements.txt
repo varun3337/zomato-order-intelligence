@@ -1,0 +1,29 @@
+# Parts A through E. Tested with CPython 3.12 on Linux CPU.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+# Small CPU-only XGBoost wheel on Colab and Linux x86-64.
+xgboost-cpu==3.0.5 ; sys_platform == "linux" and platform_machine == "x86_64"
+xgboost==3.0.5 ; sys_platform != "linux" or platform_machine != "x86_64"
+imbalanced-learn==0.14.1
+shap==0.50.0
+# Use the CPU backend with uv as shown in the README.
+torch==2.8.0+cpu ; sys_platform == "linux" and platform_machine == "x86_64"
+torch==2.8.0 ; sys_platform != "linux" or platform_machine != "x86_64"
+# Part D
+chromadb==1.5.5
+rank-bm25==0.2.2
+transformers==4.57.6
+sentence-transformers==5.2.3
+huggingface-hub==0.36.2
+safetensors==0.7.0
+tokenizers==0.22.2
+# Part E
+fastapi==0.116.1
+starlette==0.47.3
+pydantic==2.11.7
+uvicorn==0.35.0
+httpx==0.28.1
